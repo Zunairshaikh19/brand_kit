@@ -20,9 +20,15 @@ These four screens are the same widget. Only the brand is different.
 
 ## Get started
 
-```sh
-flutter pub add brand_kit
+Add it from GitHub in your `pubspec.yaml`:
+
+```yaml
+dependencies:
+  brand_kit:
+    git: https://github.com/Zunairshaikh19/brand_kit.git
 ```
+
+It needs Flutter 3.47 or newer.
 
 Add `assets/brands.json`, and list it with your logos and fonts in
 `pubspec.yaml`:
