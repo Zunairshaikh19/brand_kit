@@ -1,0 +1,35 @@
+name: brand_kit_example
+description: Four banking brands from one codebase, built with brand_kit.
+publish_to: none
+version: 0.1.0
+
+environment:
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  brand_kit:
+    path: ../
+  flutter:
+    sdk: flutter
+  material_ui: ^1.0.0
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/brands.json
+    - assets/logos/
+  fonts:
+    - family: Inter
+      fonts: [{ asset: assets/fonts/Inter.ttf }]
+    - family: Sora
+      fonts: [{ asset: assets/fonts/Sora.ttf }]
+    - family: Nunito
+      fonts: [{ asset: assets/fonts/Nunito.ttf }]
+    - family: Playfair Display
+      fonts: [{ asset: assets/fonts/PlayfairDisplay.ttf }]

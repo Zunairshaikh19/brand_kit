@@ -1,0 +1,82 @@
+{
+  "defaultBrand": "zaytoon",
+  "base": {
+    "typography": { "fontFamily": "Inter" },
+    "shape": { "radius": 16 },
+    "colors": {
+      "custom": {
+        "moneyIn": { "light": "#15803D", "dark": "#4ADE80" },
+        "moneyOut": { "light": "#B42318", "dark": "#FDA29B" }
+      }
+    },
+    "features": {
+      "transfers": true,
+      "bills": true,
+      "qrPay": true,
+      "chequeBook": false,
+      "savingsPots": false,
+      "crypto": false
+    },
+    "values": { "currency": "PKR", "dailyLimit": 250000 }
+  },
+  "brands": {
+    "zaytoon": {
+      "name": "Zaytoon Bank",
+      "tagline": "Banking with roots",
+      "colors": {
+        "primary": "#14532D",
+        "secondary": "#B7791F",
+        "light": { "surface": "#FBFAF5" }
+      },
+      "typography": { "headingFamily": "Playfair Display", "headingWeight": 600 },
+      "shape": { "radius": 10 },
+      "logos": {
+        "full": {
+          "light": "assets/logos/zaytoon_light.png",
+          "dark": "assets/logos/zaytoon_dark.png"
+        }
+      },
+      "features": { "chequeBook": true },
+      "values": { "supportPhone": "+92 21 0000 0001" }
+    },
+    "pebble": {
+      "name": "Pebble",
+      "tagline": "Small steps, big savings",
+      "colors": { "primary": "#C2410C", "secondary": "#0F766E" },
+      "typography": { "fontFamily": "Nunito", "headingWeight": 800 },
+      "shape": { "radius": 28, "buttonRadius": 999 },
+      "logos": {
+        "full": {
+          "light": "assets/logos/pebble_light.png",
+          "dark": "assets/logos/pebble_dark.png"
+        }
+      },
+      "features": { "savingsPots": true, "bills": false },
+      "values": { "currency": "AED", "dailyLimit": 10000, "supportPhone": "+971 4 000 0002" }
+    },
+    "orbit": {
+      "name": "Orbit Pay",
+      "tagline": "Money at light speed",
+      "colors": { "primary": "#4F46E5", "secondary": "#0891B2" },
+      "typography": { "fontFamily": "Sora", "headingWeight": 700 },
+      "shape": { "radius": 4 },
+      "logos": {
+        "full": {
+          "light": "assets/logos/orbit_light.png",
+          "dark": "assets/logos/orbit_dark.png"
+        }
+      },
+      "features": { "crypto": true, "savingsPots": true },
+      "values": { "currency": "USD", "dailyLimit": 5000, "supportPhone": "+1 555 0100" }
+    },
+    "orbitBusiness": {
+      "extends": "orbit",
+      "name": "Orbit Business",
+      "tagline": "Payroll in one tap",
+      "colors": { "primary": "#0F172A", "secondary": "#4F46E5" },
+      "logos": { "full": null },
+      "features": { "crypto": false, "savingsPots": false, "chequeBook": true },
+      "values": { "dailyLimit": 100000 }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+name: brand_kit
+description: >-
+  White-label Flutter apps from one JSON file. Switch brand colours, fonts,
+  logos and features at runtime, with validation and contrast checks.
+version: 0.1.0
+repository: https://github.com/Zunairshaikh19/brand_kit
+issue_tracker: https://github.com/Zunairshaikh19/brand_kit/issues
+topics:
+  - white-label
+  - theming
+  - branding
+  - feature-flags
+
+environment:
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+executables:
+  brand_kit:
+
+screenshots:
+  - description: Four brands from one codebase.
+    path: doc/screenshots/brands_light.png
+  - description: The same brands in dark mode.
+    path: doc/screenshots/brands_dark.png
